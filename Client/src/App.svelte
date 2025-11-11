@@ -82,6 +82,11 @@
 
 
 
+<footer>
+  <p>© 2025 SwissVents — Lavet af [Andreas Ellegaard]</p>
+</footer>
+
+
 
 
 <style>
@@ -135,5 +140,15 @@
   :global(button:hover) { background: #1c2230; border-color: #30384a; }
   :global(button:active) { transform: translateY(1px); }
   :global(button:disabled) { opacity: .5; cursor: not-allowed; }
+
+  footer {
+    text-align: center;
+    color: #bbb;
+    font-size: 0.9rem;
+    padding: 1rem 0;
+    border-top: 1px solid #333;
+    margin-top: 2rem;
+    background-color: #1a1a1a;
+  }
 </style>
 
