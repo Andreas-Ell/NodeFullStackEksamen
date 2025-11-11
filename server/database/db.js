@@ -1,10 +1,19 @@
 import mysql from 'mysql2/promise';
+import 'dotenv/config';
 
-async function db() {
+const dbHost = process.env.DB_HOST;
+const dbUser = process.env.DB_USER;
+const dbPassword = process.env.DB_PASSWORD;
+const dbName = process.env.DB_NAME;
+
+async function dbConnection() {
   const connection = await mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: 'dit_password',
-    database: 'dit_database_navn'
+    host: dbHost,
+    user: dbUser,
+    password: dbPassword,
+    database: dbName
   });
+  return connection;
 };
+
+export default dbConnection;
